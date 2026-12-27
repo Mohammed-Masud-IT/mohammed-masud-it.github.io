@@ -1,7 +1,7 @@
 {
   "name":    { "ar": "محمد مسعود حافظ", "en": "Mohammed Masud Hafez" },
-  "role":    { "ar": "تقنية معلومات", "en": "IT Specialist" },
-  "place":   { "ar": "تقنية معلومات · جدة", "en": "IT · Jeddah" },
+  "role":    { "ar": "أخصائي تقنية المعلومات", "en": "IT Specialist" },
+  "place":   { "ar": "أخصائي تقنية المعلومات · جدة", "en": "IT · Jeddah" },
   "tagline": { "ar": "أجعل التقنية سهلة لمن يستخدمها.", "en": "I make technology easy for the people who use it." },
   "bio":     { "ar": "أعمل في تقنية المعلومات في جدة. أحل مشاكل الأجهزة والشبكات، وأبني أدوات ذكية تختصر العمل المتكرر.", "en": "I work in IT in Jeddah. I fix computer and network problems and build smart tools that cut repetitive work." },
 
