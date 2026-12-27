@@ -1,0 +1,41 @@
+{
+  "name":    { "ar": "محمد مسعود حافظ", "en": "Mohammed Masud Hafez" },
+  "role":    { "ar": "تقنية معلومات", "en": "IT Specialist" },
+  "place":   { "ar": "تقنية معلومات · جدة", "en": "IT · Jeddah" },
+  "tagline": { "ar": "أجعل التقنية سهلة لمن يستخدمها.", "en": "I make technology easy for the people who use it." },
+  "bio":     { "ar": "أعمل في تقنية المعلومات في جدة. أحل مشاكل الأجهزة والشبكات، وأبني أدوات ذكية تختصر العمل المتكرر.", "en": "I work in IT in Jeddah. I fix computer and network problems and build smart tools that cut repetitive work." },
+
+  "whatsapp": "966552409796",
+  "email": "md.masudhafez.work@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/mh-masud",
+  "github": "https://github.com/masud-aou",
+  "photo": "photo.jpg",
+
+  "skills": [
+    { "icon": "tools",   "ar": "دعم تقني", "en": "Tech support" },
+    { "icon": "network", "ar": "شبكات", "en": "Networks" },
+    { "icon": "bot",     "ar": "أدوات ذكاء اصطناعي", "en": "AI tools" },
+    { "icon": "bulb",    "ar": "تبسيط التقنية", "en": "Simple tech tips" }
+  ],
+
+  "works": [
+    {
+      "icon": "bot",
+      "name": { "ar": "AOU Support Bot", "en": "AOU Support Bot" },
+      "badge": { "ar": "مشروع تخرج", "en": "Graduation project" },
+      "text": { "ar": "مساعد ذكي بالعربية والإنجليزية يجيب عن أسئلة طلاب الجامعة العربية المفتوحة.", "en": "An Arabic and English AI assistant that answers Arab Open University students' questions." },
+      "link": "https://github.com/masud-aou/AouSupportChatBot",
+      "link_label": "GitHub"
+    }
+  ],
+  "empty_slots": 3,
+
+  "why": [
+    { "title": { "ar": "تقنية بلا تعقيد", "en": "Tech without the jargon" }, "text": { "ar": "شروحات قصيرة للطابعات والشبكات وبرامج المكتب، بكلام يفهمه الجميع.", "en": "Short guides to printers, networks and office apps that anyone can follow." } },
+    { "title": { "ar": "مواقف من العمل", "en": "Real work situations" }, "text": { "ar": "مشاكل حقيقية واجهتها وكيف حللتها، لتستفيد منها.", "en": "Real problems I faced and how I solved them, so you can use the fix." } },
+    { "title": { "ar": "ما أتعلمه أولاً بأول", "en": "What I'm learning" }, "text": { "ar": "أشارك رحلتي في الذكاء الاصطناعي والشبكات خطوة بخطوة.", "en": "My path through AI and networking, one step at a time." } },
+    { "title": { "ar": "أدوات أبنيها", "en": "Tools I build" }, "text": { "ar": "كل أداة أنتهي منها أضعها هنا لتجربها.", "en": "Every tool I finish goes here for you to try." } }
+  ],
+
+  "channels": []
+}
